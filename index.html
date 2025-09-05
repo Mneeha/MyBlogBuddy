@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Buddy</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <header>
+  <h1>My Blog Buddy</h1>
+  <img src="blog.avif" alt="Blog Buddy Logo">
+</header>
+
+  <section class="controls">
+    <div class="filters">
+      <button data-category="all" class="active">All</button>
+      <button data-category="tech">Tech</button>
+      <button data-category="travel">Travel</button>
+      <button data-category="food">Food</button>
+    </div>
+    <div class="search">
+      <input type="text" id="searchInput" placeholder="Search by title...">
+    </div>
+  </section>
+
+  <main>
+    <div id="postsGrid" class="grid"></div>
+  </main>
+
+  <section class="pagination">
+    <button id="prevBtn">Prev</button>
+    <span id="pageInfo"></span>
+    <button id="nextBtn">Next</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
